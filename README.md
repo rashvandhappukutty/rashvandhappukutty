@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="UNCHARTED SECTOR: animated deep-space hero for Rashvandh A" width="100%"/>
+<img src="./hero.svg" alt="UNCHARTED SECTOR: animated deep-space hero for Rashvandh A" width="100%"/>
 
 <br/>
 
