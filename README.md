@@ -1,25 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:12002b,70:2a0a4d,100:000000&height=260&section=header&text=UNCHARTED%20SECTOR&fontSize=56&fontColor=BF91F3&animation=twinkling&fontAlignY=38&desc=⚠%20Unmapped%20territory%20·%20Pilot%20RASHVANDH.A%20·%20No%20human%20has%20been%20this%20deep%20⚠&descAlignY=62&descSize=15&stroke=BF91F3&strokeWidth=1" width="100%"/>
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=800&color=00E5FF&center=true&vCenter=true&width=1000&lines=%E2%96%91%E2%96%91%E2%96%91+SIGNAL+DETECTED+FROM+UNMAPPED+SPACE+%E2%96%91%E2%96%91%E2%96%91;%3E+Origin%3A+unknown.+Coordinates%3A+Tamil+Nadu%2C+Earth.;%3E+Life+form%3A+builds+AI+that+hunts+problems.;%3E+7+sectors+detected.+0+explored.;%3E+Hidden+transmission+embedded+in+the+data.;%3E+Can+you+decode+it%3F;%3E+Begin+exploration+%E2%86%93)](https://git.io/typing-svg)
+<img src="./assets/hero.svg" alt="UNCHARTED SECTOR: animated deep-space hero for Rashvandh A" width="100%"/>
 
-</div>
-
-```text
-        .        *         .            .      ·        .       ✦
-   ·         .        ·        __ .         *        .
-        ✦        .          .-'  `-.   .          ·         .
-   .        ·          *   /  ◉    \       .  ✧        *
-        *         .       |    ~    |   ·         .
-   ·        .     ✧        \  ___  /        .         ·    ✦
-        .      ·       .    `-.___.-'    *        .
-   ✦        .        *         ·      .       ✧         .
-        ·         .       .         ·       .      *
-                  >> YOU ARE HERE. NOTHING ELSE IS MAPPED. <<
-```
-
-<div align="center">
+<br/>
 
 [![Profile Scans](https://komarev.com/ghpvc/?username=rashvandhappukutty&color=bf91f3&style=for-the-badge&label=EXPLORERS+SO+FAR)](https://github.com/rashvandhappukutty)
 &nbsp;
