@@ -2,9 +2,9 @@
 
 <img src="./hero.svg" alt="UNCHARTED SECTOR: animated deep-space hero for Rashvandh A" width="100%"/>
 
-<img src="./quest.svg" alt="Pixel platformer quest through Athena, Career Copilot, Galactic AI, EduMentor AI and Forest Fire AI" width="100%"/>
-
 <br/>
+
+
 
 [![Profile Scans](https://komarev.com/ghpvc/?username=rashvandhappukutty&color=bf91f3&style=for-the-badge&label=EXPLORERS+SO+FAR)](https://github.com/rashvandhappukutty)
 &nbsp;
@@ -63,6 +63,14 @@ flowchart TD
 | 🌌 **Galactic AI** | Space simulation platform | `[INCOMING]` |
 | 📚 **EduMentor AI** | AI-powered education platform | `[INCOMING]` |
 | 🔥 **Forest Fire AI** | Satellite prediction model | `[INCOMING]` |
+
+<div align="center">
+
+<img src="./quest.svg" alt="Pixel platformer quest through Athena, Career Copilot, Galactic AI, EduMentor AI and Forest Fire AI" width="100%"/>
+
+### [🎮 PLAY THE PIXEL QUEST](https://claude.ai/artifact/DqVnyL2jQmwKxCjkvQqEGF)
+
+</div>
 
 ---
 
